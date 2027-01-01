@@ -1,9 +1,9 @@
 {
-  "rodada_em": "2026-12-31T08:08:11-03:00",
+  "rodada_em": "2027-01-01T08:08:08-03:00",
   "vencidas": 0,
-  "a_vencer_30_dias": 16,
-  "proximo_prazo": "2026-12-31",
-  "proximo_prazo_tipo": "prazo",
+  "a_vencer_30_dias": 14,
+  "proximo_prazo": "2027-01-04",
+  "proximo_prazo_tipo": "nota",
   "caixa_abertas": 83,
   "link": "https://github.com/marcioirala-foto/ai-studio-empresa"
 }
